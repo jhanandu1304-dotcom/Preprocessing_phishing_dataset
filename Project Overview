@@ -1,0 +1,25 @@
+Phishing Website Dataset - Data Preprocessing
+
+
+This project focuses on preparing a phishing website dataset for machine learning model training. Data preprocessing techniques were applied to improve data quality and create a clean dataset suitable for predictive modeling.
+
+Tasks Performed
+Checked and handled missing values
+Removed duplicate records
+Encoded categorical variables
+Standardized numerical features using StandardScaler
+Split the dataset into training and testing sets (80:20)
+Generated a clean, preprocessed dataset
+Tools & Libraries
+Python
+Pandas
+NumPy
+Scikit-learn
+Jupyter Notebook
+Dataset Information
+Total Records: 11,430
+Final Features: 87
+Target Variable: Status
+Output
+
+A machine-learning-ready dataset named Preprocessed_Phishing_Dataset.csv was created for future model training and evaluation.
